@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.2
+ruff>=0.6
+# starlette TestClient warns unless httpx2 is installed (StarletteDeprecationWarning)
+httpx2
