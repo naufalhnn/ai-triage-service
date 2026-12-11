@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Placeholder tab icon: text initials of "Triage Insiden", not a logo. -->
+  <rect width="32" height="32" rx="4" fill="#4b5563"/>
+  <text x="16" y="21.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#fff">TI</text>
+</svg>
