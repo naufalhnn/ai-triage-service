@@ -1,0 +1,388 @@
+{
+  "tasks": {
+    "S-01": {
+      "status": "done",
+      "started_at": "2026-12-11T09:28+07:00",
+      "finished_at": "2026-12-11T09:45+07:00",
+      "result": "Scaffold, PRD, backlog, 6 subagents, 2 skills; make verify OK; Docker stack healthy",
+      "title": "Project setup & agent workflow",
+      "owner": "main session"
+    },
+    "T-00": {
+      "status": "done",
+      "started_at": "2026-12-11T09:50+07:00",
+      "finished_at": "2026-12-11T09:57+07:00",
+      "result": "OpenAI-compatible, Bearer auth, JSON mode OK; default model wf/deepseek-v4.1-flash (3.5 s), timeout 30 s",
+      "title": "Verify WFLabs API contract",
+      "owner": "user + backend-engineer"
+    },
+    "T-01": {
+      "status": "done",
+      "started_at": "2026-12-11T09:58+07:00",
+      "finished_at": "2026-12-11T10:09+07:00",
+      "result": "db.py, model Incident + enums, DbSession scope=function, is_unique_violation, priority_rank; 26 test; review 2 major + 7 minor diperbaiki",
+      "title": "Database layer",
+      "owner": "backend-engineer"
+    },
+    "T-09": {
+      "status": "done",
+      "started_at": "2026-12-11T09:58+07:00",
+      "finished_at": "2026-12-11T10:03+07:00",
+      "result": "REVIEW_NOTES.md: 10 temuan per baris, 3 pertanyaan dijawab, 17 item checklist, rekomendasi request changes (7 blocker); rujukan kode menyusul setelah backend jadi",
+      "title": "REVIEW_NOTES.md",
+      "owner": "release-reviewer"
+    },
+    "T-02": {
+      "status": "done",
+      "started_at": "2026-12-11T10:09+07:00",
+      "finished_at": "2026-12-11T10:29+07:00",
+      "result": "webhook HMAC + validasi + idempotensi + masking; 3 major & 8 minor review diperbaiki (413 body cap, triage executor terpisah, tolak NUL)",
+      "title": "Webhook ingest",
+      "owner": "backend-engineer"
+    },
+    "T-03": {
+      "status": "done",
+      "started_at": "2026-12-11T10:15+07:00",
+      "finished_at": "2026-12-11T10:49+07:00",
+      "result": "LLMClient + deadline total per attempt, batas 256 KB, circuit breaker, client HTTP bersama; review diperbaiki",
+      "title": "LLM client",
+      "owner": "backend-engineer"
+    },
+    "T-04": {
+      "status": "done",
+      "started_at": "2026-12-11T10:19+07:00",
+      "finished_at": "2026-12-11T10:49+07:00",
+      "result": "parser + fallback + prompt + orchestrator + runner; blocker & 5 major review diperbaiki, sweep periodik, 515 test, smoke asli 3.1 s",
+      "title": "Parser, fallback, orchestrator",
+      "owner": "backend-engineer"
+    },
+    "T-05": {
+      "status": "done",
+      "started_at": "2026-12-11T10:29+07:00",
+      "finished_at": "2026-12-11T10:35+07:00",
+      "result": "list/detail/PATCH/retriage/stats + 61 test; smoke live 3 insiden ditriage LLM 3.3-3.9 s; review digabung ke audit QA T-06",
+      "title": "Dashboard API",
+      "owner": "backend-engineer"
+    },
+    "T-06": {
+      "status": "done",
+      "started_at": "2026-12-11T10:50+07:00",
+      "finished_at": "2026-12-11T11:09+07:00",
+      "result": "557 test (~7.5 s, offline); 28 mutant semua tertangkap; 3 bug produksi temuan QA diperbaiki (duplikat saat triage ulang, urutan retriage, nomor HP di teks message)",
+      "title": "Test suite audit",
+      "owner": "qa-engineer"
+    },
+    "T-07": {
+      "status": "done",
+      "started_at": "2026-12-11T10:03+07:00",
+      "finished_at": "2026-12-11T10:42+07:00",
+      "result": "dashboard terhubung ke API asli (18 insiden, 15 LLM + 3 fallback), aturan tombol ikuti 409 backend, layout tanpa scroll samping 375-1440 px, dev-mock dihapus",
+      "title": "React dashboard",
+      "owner": "frontend-engineer"
+    },
+    "T-08": {
+      "status": "done",
+      "started_at": "2026-12-11T10:35+07:00",
+      "finished_at": "2026-12-11T10:45+07:00",
+      "result": "docker compose: 3 service healthy ~11 s, 6 webhook (langsung + via nginx) ditriage LLM 2.6-3.5 s, data bertahan setelah restart/recreate, mode tanpa key -> fallback; healthcheck frontend, resolver nginx, UID tetap",
+      "title": "Docker end-to-end",
+      "owner": "devops-engineer"
+    },
+    "T-10": {
+      "status": "done",
+      "started_at": "2026-12-11T11:09+07:00",
+      "finished_at": "2026-12-11T11:18+07:00",
+      "result": "README 11 bagian (semua perintah dijalankan) + AI_USAGE: 7 prompt asli, tabel kode AI, 27 bug nyata dgn siapa yg menemukan; 4 mismatch doc/kode dirapikan",
+      "title": "README.md + AI_USAGE.md",
+      "owner": "docs-writer"
+    },
+    "T-11": {
+      "status": "done",
+      "started_at": "2026-12-11T11:18+07:00",
+      "finished_at": "2026-12-11T14:25+07:00",
+      "result": "review ulang mode reviewer + audit dan perbaikan UI, komentar, dan dokumen selesai; make verify OK (635 test)",
+      "title": "Final submission check",
+      "owner": "main session"
+    },
+    "T-12": {
+      "status": "done",
+      "started_at": "2026-12-11T21:59+07:00",
+      "finished_at": "2026-12-11T21:59+07:00",
+      "result": "REVIEW_NOTES.md ditulis kandidat",
+      "title": "REVIEW_NOTES.md ditulis kandidat",
+      "owner": "kandidat"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-12-11T09:28+07:00",
+      "task": "S-01",
+      "event": "start",
+      "note": "backfill: setup dimulai"
+    },
+    {
+      "at": "2026-12-11T09:45+07:00",
+      "task": "S-01",
+      "event": "done",
+      "note": "backfill: scaffold + dokumen + agents selesai"
+    },
+    {
+      "at": "2026-12-11T09:50+07:00",
+      "task": "T-00",
+      "event": "start",
+      "note": "backfill: LLM_API_KEY diisi user"
+    },
+    {
+      "at": "2026-12-11T09:57+07:00",
+      "task": "T-00",
+      "event": "done",
+      "note": "backfill: kontrak WFLabs terkonfirmasi"
+    },
+    {
+      "at": "2026-12-11T09:58+07:00",
+      "task": "T-01",
+      "event": "start",
+      "note": "backfill: backend-engineer dijalankan"
+    },
+    {
+      "at": "2026-12-11T09:58+07:00",
+      "task": "T-09",
+      "event": "start",
+      "note": "backfill: release-reviewer dijalankan paralel"
+    },
+    {
+      "at": "2026-12-11T10:02+07:00",
+      "task": "T-01",
+      "event": "note",
+      "note": "backend-engineer selesai: 13 test baru, verify OK; lanjut review"
+    },
+    {
+      "at": "2026-12-11T10:03+07:00",
+      "task": "T-07",
+      "event": "start",
+      "note": "paralel dengan backend; pakai kontrak API PRD F6"
+    },
+    {
+      "at": "2026-12-11T10:03+07:00",
+      "task": "T-09",
+      "event": "done",
+      "note": "REVIEW_NOTES.md: 10 temuan per baris, 3 pertanyaan dijawab, 17 item checklist, rekomendasi request changes (7 blocker); rujukan kode menyusul setelah backend jadi"
+    },
+    {
+      "at": "2026-12-11T10:06+07:00",
+      "task": "T-01",
+      "event": "note",
+      "note": "review: 0 blocker, 2 major (varchar 255 -> 500 di Postgres; sesi DB tertahan selama background task), 7 minor; dikirim balik ke backend-engineer"
+    },
+    {
+      "at": "2026-12-11T10:09+07:00",
+      "task": "T-01",
+      "event": "done",
+      "note": "db.py, model Incident + enums, DbSession scope=function, is_unique_violation, priority_rank; 26 test; review 2 major + 7 minor diperbaiki"
+    },
+    {
+      "at": "2026-12-11T10:09+07:00",
+      "task": "T-02",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:11+07:00",
+      "task": "T-07",
+      "event": "note",
+      "note": "UI selesai vs mock API (4 state + aksi, 1280 & 375 px, lint/build OK); sisa: uji ke backend asli setelah T-05; kolom Masuk terpotong saat panel detail terbuka di 1280 px"
+    },
+    {
+      "at": "2026-12-11T10:15+07:00",
+      "task": "T-02",
+      "event": "note",
+      "note": "backend-engineer selesai: endpoint + 116 test baru, verify OK; review jalan"
+    },
+    {
+      "at": "2026-12-11T10:15+07:00",
+      "task": "T-03",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:19+07:00",
+      "task": "T-03",
+      "event": "note",
+      "note": "LLMClient + 50 test, smoke call asli 3.0 s OK; review digabung dengan T-04"
+    },
+    {
+      "at": "2026-12-11T10:19+07:00",
+      "task": "T-04",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:21+07:00",
+      "task": "T-02",
+      "event": "note",
+      "note": "review: 0 blocker, 3 major (tanpa batas ukuran body -> OOM; triage memakai thread pool request -> webhook p95 8 s; NUL byte -> 500 di Postgres), 8 minor; antre ke backend-engineer setelah T-04"
+    },
+    {
+      "at": "2026-12-11T10:29+07:00",
+      "task": "T-02",
+      "event": "done",
+      "note": "webhook HMAC + validasi + idempotensi + masking; 3 major & 8 minor review diperbaiki (413 body cap, triage executor terpisah, tolak NUL)"
+    },
+    {
+      "at": "2026-12-11T10:29+07:00",
+      "task": "T-04",
+      "event": "note",
+      "note": "parser + fallback + orchestrator + TriageRunner selesai; uji asli WFLabs 3.9 s, hasil valid; review T-03+T-04 jalan"
+    },
+    {
+      "at": "2026-12-11T10:29+07:00",
+      "task": "T-05",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:35+07:00",
+      "task": "T-05",
+      "event": "done",
+      "note": "list/detail/PATCH/retriage/stats + 61 test; smoke live 3 insiden ditriage LLM 3.3-3.9 s; review digabung ke audit QA T-06"
+    },
+    {
+      "at": "2026-12-11T10:35+07:00",
+      "task": "T-08",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:36+07:00",
+      "task": "T-04",
+      "event": "note",
+      "note": "review T-03+T-04: 1 blocker (DB gagal setelah LLM sukses -> insiden macet di received), 5 major (output LLM dgn NUL, antrean hilang saat restart, timeout bukan batas total, tanpa circuit breaker, nomor HP format lain lolos ke LLM), 13 minor; diperbaiki agent backend baru"
+    },
+    {
+      "at": "2026-12-11T10:42+07:00",
+      "task": "T-07",
+      "event": "done",
+      "note": "dashboard terhubung ke API asli (18 insiden, 15 LLM + 3 fallback), aturan tombol ikuti 409 backend, layout tanpa scroll samping 375-1440 px, dev-mock dihapus"
+    },
+    {
+      "at": "2026-12-11T10:45+07:00",
+      "task": "T-08",
+      "event": "done",
+      "note": "docker compose: 3 service healthy ~11 s, 6 webhook (langsung + via nginx) ditriage LLM 2.6-3.5 s, data bertahan setelah restart/recreate, mode tanpa key -> fallback; healthcheck frontend, resolver nginx, UID tetap"
+    },
+    {
+      "at": "2026-12-11T10:49+07:00",
+      "task": "T-03",
+      "event": "done",
+      "note": "LLMClient + deadline total per attempt, batas 256 KB, circuit breaker, client HTTP bersama; review diperbaiki"
+    },
+    {
+      "at": "2026-12-11T10:49+07:00",
+      "task": "T-04",
+      "event": "done",
+      "note": "parser + fallback + prompt + orchestrator + runner; blocker & 5 major review diperbaiki, sweep periodik, 515 test, smoke asli 3.1 s"
+    },
+    {
+      "at": "2026-12-11T10:50+07:00",
+      "task": "T-06",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T10:53+07:00",
+      "task": "T-09",
+      "event": "note",
+      "note": "rujukan REVIEW_NOTES diperbarui ke kode asli (32 identifier dicek); 5 pernyataan yang tidak akurat dikoreksi; jebakan kontrak untuk Laravel ditambah"
+    },
+    {
+      "at": "2026-12-11T11:09+07:00",
+      "task": "T-06",
+      "event": "done",
+      "note": "557 test (~7.5 s, offline); 28 mutant semua tertangkap; 3 bug produksi temuan QA diperbaiki (duplikat saat triage ulang, urutan retriage, nomor HP di teks message)"
+    },
+    {
+      "at": "2026-12-11T11:09+07:00",
+      "task": "T-10",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T11:18+07:00",
+      "task": "T-10",
+      "event": "done",
+      "note": "README 11 bagian (semua perintah dijalankan) + AI_USAGE: 7 prompt asli, tabel kode AI, 27 bug nyata dgn siapa yg menemukan; 4 mismatch doc/kode dirapikan"
+    },
+    {
+      "at": "2026-12-11T11:18+07:00",
+      "task": "T-11",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T11:19+07:00",
+      "task": "T-11",
+      "event": "done",
+      "note": "submission-check lolos: struktur lengkap, verify OK 557 test, 3 file test wajib 224 lolos, Docker healthy + dashboard 200, secret tidak ada di file repo"
+    },
+    {
+      "at": "2026-12-11T11:26+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "user minta review ulang mode reviewer: simulasi clone bersih + review frontend + review backend menyeluruh"
+    },
+    {
+      "at": "2026-12-11T11:35+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "review ulang: backend 0 blocker/0 major/13 minor; frontend 3 major/14 minor; simulasi clone bersih: semua perintah README jalan, 3 risiko pengiriman (belum commit, brief A/B kosong, AI_USAGE tanpa kontribusi manual) + 8 minor; perbaikan backend & frontend berjalan"
+    },
+    {
+      "at": "2026-12-11T11:56+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "perbaikan review ulang selesai: backend 634 test, frontend 16 item + bug proxy CSRF; make verify OK; Docker e2e via nginx :8091 OK (CSRF 403/200, header keamanan, gzip, klik browser tanpa error, shutdown 0.8s)"
+    },
+    {
+      "at": "2026-12-11T13:51+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "README/AI_USAGE disinkronkan (634 test). Audit UI dashboard dan komentar kode selesai; audit teks dokumen berjalan"
+    },
+    {
+      "at": "2026-12-11T14:00+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "audit UI, komentar kode, dan teks dokumen selesai; bug pesan exception di triage_error sudah diperbaiki (635 test). Menunggu pilihan perbaikan dari user"
+    },
+    {
+      "at": "2026-12-11T14:09+07:00",
+      "task": "T-11",
+      "event": "note",
+      "note": "user setujui semua perbaikan audit; 4 agent perbaikan berjalan (UI, komentar, docs, REVIEW_NOTES)"
+    },
+    {
+      "at": "2026-12-11T14:25+07:00",
+      "task": "T-11",
+      "event": "done",
+      "note": "review ulang mode reviewer + audit dan perbaikan UI, komentar, dan dokumen selesai; make verify OK (635 test)"
+    },
+    {
+      "at": "2026-12-11T15:15+07:00",
+      "task": "T-12",
+      "event": "note",
+      "note": "ai-log.md dihapus; contoh prompt di AI_USAGE diganti rangkuman prompt user (setup, breakdown task, kerjakan, review)"
+    },
+    {
+      "at": "2026-12-11T21:59+07:00",
+      "task": "T-12",
+      "event": "start",
+      "note": null
+    },
+    {
+      "at": "2026-12-11T21:59+07:00",
+      "task": "T-12",
+      "event": "done",
+      "note": "REVIEW_NOTES.md ditulis kandidat"
+    }
+  ]
+}
